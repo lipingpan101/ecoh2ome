@@ -144,3 +144,46 @@ footer a:hover{color:var(--gold)}
   font-size: 17px;
   font-weight: 600;
 }
+
+/* People directory search */
+.people-search {
+  margin-top: 40px;
+  padding-top: 28px;
+  margin-bottom: 36px;
+  border-top: 1px solid #dde6e3;
+}
+
+.people-search h3 {
+  font-size: 22px;
+  color: #203B63;
+  margin: 0 0 10px;
+}
+
+.people-search p {
+  font-size: 16px;
+  color: #53636b;
+  margin: 0 0 18px;
+}
+
+.people-search input {
+  width: 100%;
+  max-width: 580px;
+  padding: 15px 20px;
+  font-size: 16px;
+  border: 1px solid #b8c9c2;
+  border-radius: 6px;
+  background: white;
+  transition: border-color 0.2s;
+}
+
+.people-search input:focus {
+  outline: none;
+  border-color: #467344;
+  box-shadow: 0 0 0 3px rgba(70,115,68,0.12);
+}
+
+.people-search #count {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #467344;
+}
