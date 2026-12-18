@@ -91,3 +91,24 @@ footer{border-top:5px solid #ffd300}
 .link:hover{background:#ffd300;text-decoration:none}
 section svg{background:#ffd300;border-radius:50%;padding:9px;width:58px;height:58px}
 @media(max-width:1050px){nav{background:#232d4b;border-bottom:4px solid #ffd300}}
+.news{background:#fffbed}
+.news-head,.story{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.news-head{margin-bottom:22px}
+.story{display:grid;grid-template-columns:22% 1fr;align-items:start;border-top:1px solid #d9dde6;padding:28px 0;overflow-wrap:anywhere}
+.story time{display:block;font-weight:bold;margin:5px 0 14px}
+.story span{display:inline-block;background:#ffd300;font-size:13px;font-weight:bold;padding:6px 12px;border-radius:20px}
+.story h2,.story h3{margin:0;font:normal clamp(25px,2.4vw,36px)/1.2 Georgia;letter-spacing:-.02em}
+.story p{margin-bottom:0;max-width:72ch}
+@media(max-width:740px){.story{grid-template-columns:1fr}.story time{display:inline-block;margin-right:14px}.news-head h2{margin-bottom:0}}
+.filters{display:flex;gap:18px;flex-wrap:wrap;margin-top:36px}
+.filters label{font-weight:bold;flex:1 1 150px}
+.filters label:first-child{flex:4 1 280px}
+.filters input,.filters select{width:100%;margin-top:9px;background:white;border:1px solid #65718a;border-radius:8px;height:50px;font:16px Arial;padding:0 14px;color:inherit}
+.paper{border-top:1px solid #ccd1da;padding:26px 0;display:grid;grid-template-columns:clamp(55px,9vw,140px) 1fr;gap:8px;overflow-wrap:anywhere;line-height:1.5}
+.paper span:first-child{grid-row:1/4;font-weight:bold}
+.paper span:nth-child(2){font:clamp(21px,2vw,29px)/1.25 Georgia}
+.paper span:last-child{font-style:italic;color:#47536d}
+.paper:hover span:nth-child(2){text-decoration:underline;text-decoration-color:#db9f00;text-underline-offset:4px}
+#more{cursor:pointer;margin-top:24px}
+#status{font-size:14px}
+@media(max-width:740px){.paper{display:flex;flex-direction:column}.news-head h2{margin-top:0}main h1{font-size:clamp(44px,12vw,60px)}nav.open{display:grid;grid-template-columns:1fr 1fr;gap:14px}nav a{padding:10px 0}}
