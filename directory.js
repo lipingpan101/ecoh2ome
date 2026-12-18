@@ -2,3 +2,4 @@ function filterPeople(q){let n=0;document.querySelectorAll('#people details').fo
 );d.hidden=!k;d.open=true;n+=k}
 );document.getElementById('count').textContent=q?n+' matching entries':''}
 
+

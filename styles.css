@@ -1,6 +1,6 @@
 
 *{box-sizing:border-box}
-body{margin:0;background:#ffffff;color:#232d4b;font:16px Arial,sans-serif}
+body{margin:0;background:#ffffff;color:#203B63;font:16px Arial,sans-serif}
 a{color:inherit;text-decoration:none}
 header,nav,.brand,.row{display:flex;align-items:center;gap:32px}
 header,section,footer,main{padding:0 8%}
@@ -9,30 +9,30 @@ header{height:82px;justify-content:space-between}
 svg{width:43px;height:43px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 nav{font-size:15px}
 nav a:hover,.link:hover{text-decoration:underline;text-underline-offset:6px}
-.btn{display:inline-flex;align-items:center;gap:18px;border-radius:30px;background:#ffd300;color:#232d4b;padding:14px 23px;font:15px Arial;border:0}
-.btn:hover{background:#ffb800;color:#232d4b}
-main{background:linear-gradient(90deg,#121b36ed,transparent 84%),linear-gradient(0deg,#121b3680,transparent 75%),url(river.jpg) center/cover;color:white;padding-block:clamp(78px,8vw,145px)}
+.btn{display:inline-flex;align-items:center;gap:18px;border-radius:30px;background:#467344;color:#203B63;padding:14px 23px;font:15px Arial;border:0}
+.btn:hover{background:#315834;color:#203B63}
+main{background:linear-gradient(90deg,#102947e0,transparent 84%),linear-gradient(0deg,#121b3680,transparent 75%),url(river.jpg) center/cover;color:white;padding-block:clamp(78px,8vw,145px)}
 small{display:flex;align-items:center;gap:14px;font:bold 12px Arial;letter-spacing:2px;text-transform:uppercase}
-small:before{content:"";width:36px;height:2px;background:#ffd300}
+small:before{content:"";width:36px;height:2px;background:#467344}
 h1,h2,h3{font:normal 48px Georgia;letter-spacing:-.04em;margin:18px 0}
 h1{font-size:clamp(60px,7.3vw,126px);margin:22px 0 12px}
 main p{font:clamp(21px,2.1vw,36px)/1.35 Georgia;margin:0 0 10px}
 main div{font-size:17px;line-height:1.6}
-main .btn{margin-top:36px;background:#ffd300;color:#232d4b;padding:17px 26px}
+main .btn{margin-top:36px;background:#467344;color:#203B63;padding:17px 26px}
 section,footer{padding-block:65px;border-bottom:1px solid #d9dde6}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:38px}
 article{padding:0 10%;border-left:1px solid #d9dde6}
 article:first-child{padding-left:0;border:none}
 article:last-child{padding-right:0}
 h3{font-size:28px;letter-spacing:-.025em}
-p{line-height:1.7;color:#39445a}
+p{line-height:1.7;color:#333D42}
 main p,footer p{color:inherit}
 summary{cursor:pointer;font-weight:bold;font-size:15px}
-details[open] summary{color:#834600}
+details[open] summary{color:#467344}
 .row{justify-content:space-between;padding:22px 0;font:23px/1.4 Georgia;border-bottom:1px solid #d9dde6}
-.row:hover{color:#834600}
-#publications{background:#fffbed}
-footer{background:#232d4b;color:white}
+.row:hover{color:#467344}
+#publications{background:#F7F9F8}
+footer{background:#203B63;color:white}
 .link{display:inline-block;border-bottom:1px solid;padding:5px 0;margin:10px 25px 0 0}
 button{display:none}
 
@@ -57,7 +57,7 @@ section details:not(article details){margin:25px 0}
 section details:not(article details) summary{font:25px Georgia;padding:12px 0}
 input{padding:15px;border:1px solid #65718a;border-radius:8px;width:min(100%,480px);font:inherit}
 li{line-height:1.65}
-#people,#about{background:#fffbed}
+#people,#about{background:#F7F9F8}
 ul{columns:2}
 li{break-inside:avoid}
 [hidden]{display:none!important}
@@ -71,8 +71,8 @@ nav{gap:10px;font-size:13px}
 
 
 header{position:relative;z-index:2}
-nav a[aria-current]:not(.btn){text-decoration:underline;text-decoration-color:#ffd300;text-underline-offset:8px;text-decoration-thickness:4px}
-nav .btn[aria-current]{background:#ffb800}
+nav a[aria-current]:not(.btn){text-decoration:underline;text-decoration-color:#467344;text-underline-offset:8px;text-decoration-thickness:4px}
+nav .btn[aria-current]{background:#315834}
 .page{min-height:65vh}
 .page h1{font-size:clamp(42px,5vw,76px);margin-bottom:36px}
 .page>p,.intro{font-size:18px}
@@ -80,35 +80,53 @@ footer{padding-block:36px}
 footer p{font-size:14px;color:#e6e9f1}
 nav.open{max-height:calc(100dvh - 74px);overflow:auto}
 @media(min-width:1221px) and (max-width:1450px){header{padding-inline:4%}nav{gap:16px}}
-@media(max-width:1050px){nav{gap:22px}nav.open{box-shadow:0 14px 22px #232d4b26}}
+@media(max-width:1050px){nav{gap:22px}nav.open{box-shadow:0 14px 22px #203B6326}}
 
-header{background:#232d4b;color:white;box-shadow:0 4px #ffd300}
-.brand svg,main small,footer a:hover{color:#ffd300}
-small:before{height:4px}
-.btn{font-weight:700}
-footer{border-top:5px solid #ffd300}
-.link{border-bottom:3px solid #ffd300}
-.link:hover{background:#ffd300;text-decoration:none}
-section svg{background:#ffd300;border-radius:50%;padding:9px;width:58px;height:58px}
-@media(max-width:1050px){nav{background:#232d4b;border-bottom:4px solid #ffd300}}
-.news{background:#fffbed}
+.news{background:#F7F9F8}
 .news-head,.story{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
 .news-head{margin-bottom:22px}
 .story{display:grid;grid-template-columns:22% 1fr;align-items:start;border-top:1px solid #d9dde6;padding:28px 0;overflow-wrap:anywhere}
 .story time{display:block;font-weight:bold;margin:5px 0 14px}
-.story span{display:inline-block;background:#ffd300;font-size:13px;font-weight:bold;padding:6px 12px;border-radius:20px}
+.story span{display:inline-block;background:#467344;font-size:13px;font-weight:bold;padding:6px 12px;border-radius:20px}
 .story h2,.story h3{margin:0;font:normal clamp(25px,2.4vw,36px)/1.2 Georgia;letter-spacing:-.02em}
 .story p{margin-bottom:0;max-width:72ch}
 @media(max-width:740px){.story{grid-template-columns:1fr}.story time{display:inline-block;margin-right:14px}.news-head h2{margin-bottom:0}}
-.filters{display:flex;gap:18px;flex-wrap:wrap;margin-top:36px}
-.filters label{font-weight:bold;flex:1 1 150px}
-.filters label:first-child{flex:4 1 280px}
-.filters input,.filters select{width:100%;margin-top:9px;background:white;border:1px solid #65718a;border-radius:8px;height:50px;font:16px Arial;padding:0 14px;color:inherit}
-.paper{border-top:1px solid #ccd1da;padding:26px 0;display:grid;grid-template-columns:clamp(55px,9vw,140px) 1fr;gap:8px;overflow-wrap:anywhere;line-height:1.5}
-.paper span:first-child{grid-row:1/4;font-weight:bold}
-.paper span:nth-child(2){font:clamp(21px,2vw,29px)/1.25 Georgia}
-.paper span:last-child{font-style:italic;color:#47536d}
-.paper:hover span:nth-child(2){text-decoration:underline;text-decoration-color:#db9f00;text-underline-offset:4px}
-#more{cursor:pointer;margin-top:24px}
-#status{font-size:14px}
-@media(max-width:740px){.paper{display:flex;flex-direction:column}.news-head h2{margin-top:0}main h1{font-size:clamp(44px,12vw,60px)}nav.open{display:grid;grid-template-columns:1fr 1fr;gap:14px}nav a{padding:10px 0}}
+
+/* EcoH₂OMe identity */
+:root{--navy:#203b63;--leaf:#467344;--water:#298ca8;--gold:#e5b742}
+header{background:white;height:88px;border-bottom:1px solid #dde6e3}
+.brand{display:block;width:202px;aspect-ratio:405/121;overflow:hidden;flex:none}
+.brand img{display:block;width:321.482%;max-width:none;clip-path:polygon(0 0,26% 0,26% 39%,31% 39%,31% 86%,0 86%)}
+nav{gap:clamp(22px,3vw,48px);font-size:16px;font-weight:600}
+nav a[aria-current]:not(.btn),nav a:not(.btn):hover{color:var(--leaf);text-decoration:underline;text-decoration-color:var(--leaf);text-underline-offset:8px;text-decoration-thickness:2px}
+.btn,main .btn,nav .btn[aria-current]{background:var(--leaf);color:white;border-radius:6px;font-weight:600}
+.btn:hover,main .btn:hover{color:white;background:#315834;text-decoration:none}
+h1,h2,h3,.story h2,.story h3,.row{font-family:Arial,sans-serif;font-weight:600;letter-spacing:-.035em}
+h1{font-size:clamp(46px,6.5vw,96px)}
+.page h1{font-size:clamp(38px,4.3vw,60px)}
+h2{font-size:clamp(30px,3vw,44px)}
+.page h2{margin-top:44px}
+h3{font-size:24px}
+main p{font-family:Arial,sans-serif;max-width:32ch;text-wrap:balance}
+main small:before{background:var(--gold)}
+main small{color:white}
+main .btn{border:1px solid #ffffff66}
+section small,section svg{color:var(--leaf)}
+.link{color:#11657c;border-bottom:2px solid var(--water);margin-top:16px}
+.link:hover,.row:hover{color:var(--leaf);text-decoration:none}
+#publications{scroll-margin-top:20px}
+.row{font-size:21px;letter-spacing:-.01em}
+.row span{color:var(--water)}
+.story span{color:#325a36;background:#dfeddf;border-radius:4px}
+footer{padding-block:44px}
+footer strong{font-size:24px}
+footer a{display:inline-block;margin:8px 24px 0 0}
+footer a:hover{color:var(--gold)}
+:focus-visible{outline:3px solid var(--water);outline-offset:4px}
+@media(max-width:1050px){
+ header{height:74px}.brand{width:164px}
+ nav.open{box-shadow:0 12px 20px #203b6322;gap:16px}
+ nav a{padding:9px}
+ main{background-image:linear-gradient(90deg,#102947e6,#10294755),url(river.jpg);padding-block:64px}
+ main p{font-size:22px}
+}
