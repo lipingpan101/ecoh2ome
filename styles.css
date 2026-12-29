@@ -396,22 +396,30 @@ footer a:hover{color:var(--gold)}
     margin-bottom: 28px;
   }
 }
+/* Group name */
+main .group-name {
+  margin-bottom: 24px;
+  line-height: 1.05;
+}
 
-.group-name sub {
-  position: relative;
-  font-size: 0.5em;
+/* Smaller 2 aligned with the baseline */
+main .group-name sub {
+  position: static;
+  font-size: 0.55em;
   line-height: 0;
   vertical-align: baseline;
-  bottom: -0.22em;
-  margin-inline: 0.02em;
+  margin-inline: 0.015em;
 }
 
-.group-title {
+/* Full research group name */
+main .group-title {
   font-weight: 400;
-  line-height: 1.4;
+  line-height: 1.35;
+  color: #ffffff;
 }
 
-.group-title strong {
+/* Highlight the origin of EcoH₂OMe */
+main .group-title strong {
+  color: #F4D477;
   font-weight: 700;
-  color: inherit;
 }
