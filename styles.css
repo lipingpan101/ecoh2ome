@@ -396,13 +396,22 @@ footer a:hover{color:var(--gold)}
     margin-bottom: 28px;
   }
 }
-/* Group name */
+
+/* =========================================
+   Homepage hero – refined typography
+   ========================================= */
+
+/* Main group name */
 main .group-name {
-  margin-bottom: 24px;
+  font-size: clamp(54px, 6.5vw, 110px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
   line-height: 1.05;
+  margin-bottom: 28px;
+  color: #ffffff;
 }
 
-/* Smaller 2 aligned with the baseline */
+/* Smaller baseline-aligned 2 */
 main .group-name sub {
   position: static;
   font-size: 0.55em;
@@ -413,13 +422,73 @@ main .group-name sub {
 
 /* Full research group name */
 main .group-title {
+  font-size: clamp(20px, 1.85vw, 32px);
   font-weight: 400;
-  line-height: 1.35;
-  color: #ffffff;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  color: #F0F2F4;
+  margin-bottom: 18px;
 }
 
-/* Highlight the origin of EcoH₂OMe */
+/* Champagne gold highlights */
 main .group-title strong {
-  color: #F4D477;
-  font-weight: 700;
+  color: #E5CC91;
+  font-weight: 600;
+}
+
+/* Adelaide, Australia */
+main .group-title + div {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Explore research button */
+main .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 6px;
+  padding: 15px 28px;
+  margin-top: 36px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Button hover effect */
+main .btn:hover {
+  background: #ffffff;
+  color: #102947;
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Mobile devices */
+@media (max-width: 768px) {
+
+  main .group-name {
+    font-size: clamp(44px, 11vw, 72px);
+    margin-bottom: 22px;
+  }
+
+  main .group-title {
+    font-size: 20px;
+    line-height: 1.45;
+    margin-bottom: 14px;
+  }
+
+  main .group-title + div {
+    font-size: 15px;
+  }
+
+  main .btn {
+    font-size: 14px;
+    padding: 13px 24px;
+    margin-top: 28px;
+  }
+
 }
