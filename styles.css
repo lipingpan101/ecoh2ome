@@ -396,3 +396,22 @@ footer a:hover{color:var(--gold)}
     margin-bottom: 28px;
   }
 }
+
+.group-name sub {
+  position: relative;
+  font-size: 0.5em;
+  line-height: 0;
+  vertical-align: baseline;
+  bottom: -0.22em;
+  margin-inline: 0.02em;
+}
+
+.group-title {
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.group-title strong {
+  font-weight: 700;
+  color: inherit;
+}
