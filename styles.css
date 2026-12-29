@@ -492,3 +492,39 @@ main .btn:hover {
   }
 
 }
+
+/* Homepage group introduction */
+
+.group-intro {
+  padding-block: clamp(60px, 6vw, 100px);
+  background: #ffffff;
+}
+
+.group-intro h2 {
+  margin-bottom: 28px;
+}
+
+.group-intro .intro {
+  max-width: 900px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #374754;
+  margin-bottom: 18px;
+}
+
+.group-intro .link {
+  margin-top: 16px;
+  margin-right: 30px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .group-intro {
+    padding-block: 48px;
+  }
+
+  .group-intro .intro {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+}
