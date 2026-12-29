@@ -528,3 +528,45 @@ main .btn:hover {
     line-height: 1.7;
   }
 }
+
+/* EcoH₂OMe in body text and footer */
+.water-sub {
+  position: static;
+  vertical-align: baseline;
+  font-size: 0.65em;
+  line-height: 0;
+  margin-inline: 0.015em;
+}
+
+.group-intro .water-sub { font-size: 0.7em; }
+footer .water-sub { font-size: 0.6em; }
+
+/* Preserve EcoH₂OMe branding in page labels */
+.page > small:has(.water-sub) {
+  text-transform: none;
+  letter-spacing: 0.08em;
+}
+
+.page > small .water-sub {
+  font-size: 0.7em;
+  vertical-align: baseline;
+  letter-spacing: normal;
+}
+
+/* Group name in section labels */
+
+.group-label {
+  display: inline;
+  text-transform: none;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.group-label .water-sub {
+  font-size: 0.7em;
+  vertical-align: baseline;
+  position: static;
+  line-height: 0;
+  letter-spacing: normal;
+  margin: 0;
+}

@@ -1,17 +1,82 @@
 <!doctype html>
-<html lang="en-AU"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>News | EcoH₂OMe · Flinders University</title>
-<link rel="stylesheet" href="styles.css?v=eco2"></head><body>
-<header><a class="brand" href="index.html"><img src="group-logo.webp" alt="EcoH₂OMe home"></a>
-<button aria-label="Menu" aria-controls="menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('menu').classList.toggle('open'))">☰</button>
-<nav id="menu" aria-label="Main"><a href="index.html" aria-current="true">Home</a>
-<a href="about.html">About</a>
-<a href="people.html">People</a>
-<a href="research.html">Research</a>
-<a href="join.html" class="btn">Join Us</a>
-</nav></header>
+<html lang="en-AU">
 
-<section class="page news" role="main"><small>EcoH₂OMe research group</small><h1>Group news</h1><div id="updates"><noscript>Enable JavaScript to view the news feed.</noscript></div><script src="news.js"></script><script src="news-view.js"></script></section>
-<footer><strong>EcoH₂OMe</strong><p>Ecohydrology and Hydrometeorology Research Group<br>Flinders University · Adelaide, Australia</p>
-</footer></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>News | EcoH₂OMe · Flinders University</title>
+
+  <link rel="stylesheet" href="styles.css?v=eco3">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header>
+
+    <a class="brand" href="index.html">
+      <img src="group-logo.webp" alt="EcoH₂OMe home">
+    </a>
+
+    <button
+      aria-label="Menu"
+      aria-controls="menu"
+      aria-expanded="false"
+      onclick="this.setAttribute('aria-expanded',
+        document.getElementById('menu').classList.toggle('open'))">
+      ☰
+    </button>
+
+    <nav id="menu" aria-label="Main">
+      <a href="index.html" aria-current="true">Home</a>
+      <a href="about.html">About</a>
+      <a href="people.html">People</a>
+      <a href="research.html">Research</a>
+      <a href="join.html" class="btn">Join Us</a>
+    </nav>
+
+  </header>
+
+  <!-- Group news -->
+  <section class="page news" role="main" id="news">
+
+    <small><span class="group-label">EcoH<sub class="water-sub">2</sub>OMe</span>Research Group</small>
+
+    <h1>Group news</h1>
+
+    <!-- Dynamic news feed -->
+    <div id="updates">
+      <noscript>
+        Enable JavaScript to view the news feed.
+      </noscript>
+    </div>
+
+    <!-- News scripts -->
+    <script src="news.js"></script>
+    <script src="news-view.js"></script>
+
+    <!-- Return to homepage -->
+    <a class="link" href="index.html">
+      ← Back to home
+    </a>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+
+    <strong>
+      EcoH<sub class="water-sub">2</sub>OMe
+    </strong>
+
+    <p>
+      Ecohydrology and Hydrometeorology Research Group<br>
+      Flinders University · Adelaide, Australia
+    </p>
+
+  </footer>
+
+</body>
+
+</html>
